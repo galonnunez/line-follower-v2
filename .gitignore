@@ -1,0 +1,37 @@
+# Each rule says why it is here. Large binaries go to GitHub Releases, not git.
+
+# KiCad: backups, caches and per-user settings (sources .kicad_pro/.kicad_sch/.kicad_pcb ARE tracked)
+*-backups/
+_autosave-*
+fp-info-cache
+*.kicad_prl
+*.lck
+*.bak
+
+# Fusion 360 / CAD: lock and temp files (the exported .f3d/.step/.stl ARE tracked)
+*.tmp
+~$*
+
+# Arduino / PlatformIO build output
+build/
+.pio/
+.vscode/.browse*
+
+# Secrets: WiFi passwords and tokens live here; commit secrets.example.h instead
+secrets.h
+
+# Python analysis
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+
+# Raw photos and videos stay outside the repo; compressed picks go to assets/images/
+raw_media/
+
+# Operating system junk
+Thumbs.db
+desktop.ini
+.DS_Store
+
+.history/
+*missing3Dmodels.txt

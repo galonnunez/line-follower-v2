@@ -1,0 +1,155 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "b0b8f693-5476-4f17-8865-c48c1853d68a")
+	(paper "A4")
+	(title_block
+		(date "2026-05-28")
+	)
+	(lib_symbols)
+	(sheet
+		(at 127 26.67)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "85b13ec7-e829-436a-a39e-7ded72129510")
+		(property "Sheetname" "MOTORS"
+			(at 127 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MOTOR_DRIVERS.kicad_sch"
+			(at 127 31.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "velocistaa_V2"
+				(path "/b0b8f693-5476-4f17-8865-c48c1853d68a"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 58.42 27.305)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f4917052-9a2f-4341-b1a3-d14ead8910e8")
+		(property "Sheetname" "MCU & POWER"
+			(at 58.42 26.5934 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 58.42 31.6996 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "velocistaa_V2"
+				(path "/b0b8f693-5476-4f17-8865-c48c1853d68a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 90.17 26.67)
+		(size 12.7 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f5cf9fb7-c4e8-48dc-8205-47e1e913fd0e")
+		(property "Sheetname" "SENSORS"
+			(at 90.17 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "SENSOR_ARRAY.kicad_sch"
+			(at 90.17 31.0646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "velocistaa_V2"
+				(path "/b0b8f693-5476-4f17-8865-c48c1853d68a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
